@@ -1,0 +1,13 @@
+# brookevance local ignores (e203c2)
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+dist/
+build/
+*.egg-info/
+.venv/
+.ruff_cache/
+coverage.xml
+.mypy_cache/
+.coverage
